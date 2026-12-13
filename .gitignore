@@ -1,0 +1,20 @@
+# CMake and compiler output
+/build/
+/**/build/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/build.ninja
+**/.ninja_deps
+**/.ninja_log
+**/*.o
+**/*.obj
+**/*.a
+
+# IDE and local configuration
+*.user
+.vscode/
+.idea/
+.DS_Store
+
+# Vercel local configuration
+.vercel/

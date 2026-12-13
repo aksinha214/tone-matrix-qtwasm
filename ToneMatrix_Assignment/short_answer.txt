@@ -1,0 +1,39 @@
+Q1:
+Run the Bouncing Balls demo with the debugger and record what you observe for allBalls[0].
+The _id value should stay the same because the ball keeps its identity. The _x and _y values
+change by the ball's _vx and _vy values on each move. When a boundary is crossed, the
+velocity is reversed, but the position itself is not moved back inside the bounds.
+
+Q2:
+Run the demo with a repeatable random seed and record the ID of a ball that starts beyond
+the allowed right or bottom position. Its position may move back and forth near that edge,
+because the boundary check reverses its velocity but does not correct its position.
+Describe the values you actually see in the debugger for your chosen ball.
+
+Q3:
+After changing the stuck ball's _x and _y values to 0, continue stepping through the debugger.
+Record what happens on your computer. Position (0, 0) is inside the normal bounce area, so
+the ball should resume moving and only reverse direction when it reaches a boundary.
+
+Q4:
+Run the three memory-error examples separately and write down the actual result on this
+computer. These behaviours are undefined and can vary: an out-of-bounds access may appear
+to work or corrupt data; deleting the same array twice may crash or corrupt the heap; and
+using memory after delete may show old data or crash. Do not copy a result you did not observe.
+
+Q5:
+The array length is 8000 / 1000 = 8. When the string is first created, all eight entries
+are 0. After pluck(), the first four entries are +0.05 and the last four entries are -0.05:
+[+0.05, +0.05, +0.05, +0.05, -0.05, -0.05, -0.05, -0.05].
+
+Q6:
+After four calls to nextSample(), the first three entries have each been replaced by
+0.995 * ((+0.05 + +0.05) / 2) = +0.04975. The fourth entry becomes
+0.995 * ((+0.05 + -0.05) / 2) = 0. The remaining entries have not been changed yet:
+[+0.04975, +0.04975, +0.04975, 0, -0.05, -0.05, -0.05, -0.05].
+
+Q7:
+Changing +0.05 and -0.05 to +0.25 and -0.25 increases the amplitude by a factor of five.
+It does not change the frequency, because the buffer length stays the same, and it does not
+change the waveform pattern. The sound should be louder while keeping the same pitch and
+basic tone character.
